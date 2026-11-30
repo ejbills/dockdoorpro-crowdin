@@ -20838,8 +20838,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "إضافة أوامر قائمة Dock الخاصة بالتطبيق"
           }
         },
         "ca" : {
@@ -20862,8 +20862,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Dock-Menübefehle der App hinzufügen"
           }
         },
         "el" : {
@@ -20874,8 +20874,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Añadir los comandos del menú del Dock de la app"
           }
         },
         "fi" : {
@@ -20886,8 +20886,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Ajouter les commandes du menu du Dock de l’app"
           }
         },
         "he" : {
@@ -20898,8 +20898,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Az app Dock-menüparancsainak hozzáadása"
           }
         },
         "it" : {
@@ -20910,8 +20910,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "アプリのDockメニューコマンドを追加"
           }
         },
         "ko" : {
@@ -20922,8 +20922,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Dock-menuopdrachten van de app toevoegen"
           }
         },
         "no" : {
@@ -20934,14 +20934,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Dodawaj polecenia z menu Docka aplikacji"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Adicionar os Comandos do Menu da Dock da App"
           }
         },
         "pt-BR" : {
@@ -20958,8 +20958,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Добавлять команды из меню Dock приложения"
           }
         },
         "sr" : {
@@ -20970,14 +20970,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Lägg till appens Dock-menykommandon"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Uygulamanın Dock Menüsü Komutlarını Ekle"
           }
         },
         "uk" : {
@@ -20988,20 +20988,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "Thêm các lệnh menu Dock của ứng dụng"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "添加应用的 Dock 菜单命令"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the App's Dock Menu Commands"
+            "state" : "translated",
+            "value" : "加入應用程式的 Dock 選單指令"
           }
         }
       }
@@ -21377,8 +21377,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "إضافة الأوامر التي يضعها التطبيق في قائمته على Dock في macOS، مثل «نافذة جديدة» أو عناصر التحكم في التشغيل، إلى قائمة النقر بزر الماوس الأيمن الخاصة به"
           }
         },
         "ca" : {
@@ -21401,8 +21401,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Die Befehle, die eine App in ihrem Menü im macOS-Dock anbietet, etwa „Neues Fenster“ oder Wiedergabesteuerungen, zu ihrem Kontextmenü hinzufügen"
           }
         },
         "el" : {
@@ -21413,8 +21413,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Añade al menú contextual de una app los comandos que esta incluye en su menú del Dock de macOS, como Nueva ventana o los controles de reproducción"
           }
         },
         "fi" : {
@@ -21425,8 +21425,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Ajoute au menu contextuel d’une app les commandes qu’elle propose dans son menu du Dock de macOS, comme Nouvelle fenêtre ou les commandes de lecture"
           }
         },
         "he" : {
@@ -21437,8 +21437,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Az app által a macOS Dockban lévő menüjében kínált parancsok, például az Új ablak vagy a lejátszásvezérlők hozzáadása az app jobb kattintásos menüjéhez"
           }
         },
         "it" : {
@@ -21449,8 +21449,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "「新規ウインドウ」や再生コントロールなど、アプリがmacOSのDockのメニューに用意しているコマンドを、そのアプリの右クリックメニューに追加"
           }
         },
         "ko" : {
@@ -21461,8 +21461,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Voeg de opdrachten die een app in zijn menu in het macOS-Dock aanbiedt, zoals ‘Nieuw venster’ of afspeelknoppen, toe aan het contextmenu van de app"
           }
         },
         "no" : {
@@ -21473,14 +21473,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Dodawaj do menu podręcznego aplikacji polecenia, które umieszcza ona w swoim menu w Docku macOS, takie jak „Nowe okno” czy sterowanie odtwarzaniem"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Adicionar ao menu de clique direito de uma app os comandos que esta coloca no seu menu na Dock do macOS, como Nova janela ou os controlos de reprodução"
           }
         },
         "pt-BR" : {
@@ -21497,8 +21497,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Добавлять в контекстное меню приложения команды, которые оно размещает в своём меню в Dock macOS, например «Новое окно» или управление воспроизведением"
           }
         },
         "sr" : {
@@ -21509,14 +21509,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Lägg till de kommandon som en app har i sin meny i macOS Dock, till exempel Nytt fönster eller uppspelningsreglage, i appens högerklicksmeny"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Bir uygulamanın macOS Dock'undaki menüsüne koyduğu komutları, örneğin Yeni Pencere veya oynatma denetimlerini, o uygulamanın sağ tık menüsüne ekle"
           }
         },
         "uk" : {
@@ -21527,20 +21527,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "Thêm các lệnh mà ứng dụng đặt trong menu của nó trên Dock của macOS, như Cửa sổ mới hoặc các nút điều khiển phát lại, vào menu chuột phải của ứng dụng đó"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "将应用在 macOS Dock 菜单中提供的命令（如“新建窗口”或播放控制）添加到该应用的右键菜单"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu"
+            "state" : "translated",
+            "value" : "將應用程式在 macOS Dock 選單中提供的指令，例如「新增視窗」或播放控制，加入該應用程式的右鍵選單"
           }
         }
       }
@@ -21556,8 +21556,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "إضافة الأوامر التي يضعها التطبيق في قائمته على Dock في macOS، مثل «نافذة جديدة» أو عناصر التحكم في التشغيل، إلى قائمة النقر بزر الماوس الأيمن الخاصة به."
           }
         },
         "ca" : {
@@ -21580,8 +21580,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Die Befehle, die eine App in ihrem Menü im macOS-Dock anbietet, etwa „Neues Fenster“ oder Wiedergabesteuerungen, zu ihrem Kontextmenü hinzufügen."
           }
         },
         "el" : {
@@ -21592,8 +21592,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Añade al menú contextual de una app los comandos que esta incluye en su menú del Dock de macOS, como Nueva ventana o los controles de reproducción."
           }
         },
         "fi" : {
@@ -21604,8 +21604,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Ajoute au menu contextuel d’une app les commandes qu’elle propose dans son menu du Dock de macOS, comme Nouvelle fenêtre ou les commandes de lecture."
           }
         },
         "he" : {
@@ -21616,8 +21616,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Az app által a macOS Dockban lévő menüjében kínált parancsok, például az Új ablak vagy a lejátszásvezérlők hozzáadása az app jobb kattintásos menüjéhez."
           }
         },
         "it" : {
@@ -21628,8 +21628,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "「新規ウインドウ」や再生コントロールなど、アプリがmacOSのDockのメニューに用意しているコマンドを、そのアプリの右クリックメニューに追加します。"
           }
         },
         "ko" : {
@@ -21640,8 +21640,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Voeg de opdrachten die een app in zijn menu in het macOS-Dock aanbiedt, zoals ‘Nieuw venster’ of afspeelknoppen, toe aan het contextmenu van de app."
           }
         },
         "no" : {
@@ -21652,14 +21652,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Dodawaj do menu podręcznego aplikacji polecenia, które umieszcza ona w swoim menu w Docku macOS, takie jak „Nowe okno” czy sterowanie odtwarzaniem."
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Adicionar ao menu de clique direito de uma app os comandos que esta coloca no seu menu na Dock do macOS, como Nova janela ou os controlos de reprodução."
           }
         },
         "pt-BR" : {
@@ -21676,8 +21676,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Добавлять в контекстное меню приложения команды, которые оно размещает в своём меню в Dock macOS, например «Новое окно» или управление воспроизведением."
           }
         },
         "sr" : {
@@ -21688,14 +21688,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Lägg till de kommandon som en app har i sin meny i macOS Dock, till exempel Nytt fönster eller uppspelningsreglage, i appens högerklicksmeny."
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Bir uygulamanın macOS Dock'undaki menüsüne koyduğu komutları, örneğin Yeni Pencere veya oynatma denetimlerini, o uygulamanın sağ tık menüsüne ekle."
           }
         },
         "uk" : {
@@ -21706,20 +21706,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "Thêm các lệnh mà ứng dụng đặt trong menu của nó trên Dock của macOS, như Cửa sổ mới hoặc các nút điều khiển phát lại, vào menu chuột phải của ứng dụng đó."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "将应用在 macOS Dock 菜单中提供的命令（如“新建窗口”或播放控制）添加到该应用的右键菜单。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Add the commands an app puts in its menu on the macOS Dock, like New Window or playback controls, to its right-click menu."
+            "state" : "translated",
+            "value" : "將應用程式在 macOS Dock 選單中提供的指令，例如「新增視窗」或播放控制，加入該應用程式的右鍵選單。"
           }
         }
       }
@@ -385226,8 +385226,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "أوامر قائمة النقر بزر الماوس الأيمن"
           }
         },
         "ca" : {
@@ -385250,8 +385250,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Befehle im Kontextmenü"
           }
         },
         "el" : {
@@ -385262,8 +385262,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Comandos del menú contextual"
           }
         },
         "fi" : {
@@ -385274,8 +385274,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Commandes du menu contextuel"
           }
         },
         "he" : {
@@ -385286,8 +385286,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Jobb kattintásos menü parancsai"
           }
         },
         "it" : {
@@ -385298,8 +385298,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "右クリックメニューのコマンド"
           }
         },
         "ko" : {
@@ -385310,8 +385310,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Opdrachten in het contextmenu"
           }
         },
         "no" : {
@@ -385322,14 +385322,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Polecenia menu podręcznego"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Comandos do Menu de Clique Direito"
           }
         },
         "pt-BR" : {
@@ -385346,8 +385346,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Команды контекстного меню"
           }
         },
         "sr" : {
@@ -385358,14 +385358,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Kommandon i högerklicksmenyn"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Sağ Tık Menüsü Komutları"
           }
         },
         "uk" : {
@@ -385376,20 +385376,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "Lệnh trong menu chuột phải"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "右键菜单命令"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Right-Click Menu Commands"
+            "state" : "translated",
+            "value" : "右鍵選單指令"
           }
         }
       }
@@ -422652,8 +422652,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "عرض اختصارات لوحة المفاتيح، مثل ⌘N، بجانب الأوامر في قائمة النقر بزر الماوس الأيمن للتطبيق"
           }
         },
         "ca" : {
@@ -422676,8 +422676,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Tastaturkurzbefehle wie ⌘N neben den Befehlen im Kontextmenü einer App anzeigen"
           }
         },
         "el" : {
@@ -422688,8 +422688,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Muestra los atajos de teclado, como ⌘N, junto a los comandos del menú contextual de una app"
           }
         },
         "fi" : {
@@ -422700,8 +422700,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Affiche les raccourcis clavier, comme ⌘N, à côté des commandes dans le menu contextuel d’une app"
           }
         },
         "he" : {
@@ -422712,8 +422712,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Billentyűparancsok, például ⌘N megjelenítése a parancsok mellett az app jobb kattintásos menüjében"
           }
         },
         "it" : {
@@ -422724,8 +422724,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "アプリの右クリックメニューのコマンドの横に、⌘Nなどのキーボードショートカットを表示"
           }
         },
         "ko" : {
@@ -422736,8 +422736,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Toon sneltoetsen, zoals ⌘N, naast de opdrachten in het contextmenu van een app"
           }
         },
         "no" : {
@@ -422748,14 +422748,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Pokazuj skróty klawiaturowe, takie jak ⌘N, obok poleceń w menu podręcznym aplikacji"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Mostrar atalhos de teclado, como ⌘N, junto aos comandos no menu de clique direito de uma app"
           }
         },
         "pt-BR" : {
@@ -422772,8 +422772,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Показывать сочетания клавиш, например ⌘N, рядом с командами в контекстном меню приложения"
           }
         },
         "sr" : {
@@ -422784,14 +422784,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Visa kortkommandon, till exempel ⌘N, bredvid kommandona i en apps högerklicksmeny"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Bir uygulamanın sağ tık menüsündeki komutların yanında ⌘N gibi klavye kısayollarını göster"
           }
         },
         "uk" : {
@@ -422802,20 +422802,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "Hiển thị phím tắt bàn phím, như ⌘N, bên cạnh các lệnh trong menu chuột phải của ứng dụng"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "在应用右键菜单的命令旁显示键盘快捷键，如 ⌘N"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show keyboard shortcuts, like ⌘N, beside the commands in an app's right-click menu"
+            "state" : "translated",
+            "value" : "在應用程式右鍵選單的指令旁顯示鍵盤快速鍵，例如 ⌘N"
           }
         }
       }
@@ -423368,8 +423368,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "إظهار اسم القائمة بجانب الأوامر"
           }
         },
         "ca" : {
@@ -423392,8 +423392,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Menünamen bei Befehlen anzeigen"
           }
         },
         "el" : {
@@ -423404,8 +423404,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Mostrar nombre del menú en los comandos"
           }
         },
         "fi" : {
@@ -423416,8 +423416,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Afficher le nom du menu sur les commandes"
           }
         },
         "he" : {
@@ -423428,8 +423428,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Menünév megjelenítése a parancsoknál"
           }
         },
         "it" : {
@@ -423440,8 +423440,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "コマンドにメニュー名を表示"
           }
         },
         "ko" : {
@@ -423452,8 +423452,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Menunaam bij opdrachten tonen"
           }
         },
         "no" : {
@@ -423464,14 +423464,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Pokazuj nazwę menu przy poleceniach"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Mostrar Nome do Menu nos Comandos"
           }
         },
         "pt-BR" : {
@@ -423488,8 +423488,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Показывать название меню у команд"
           }
         },
         "sr" : {
@@ -423500,14 +423500,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Visa menynamn vid kommandon"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Komutlarda Menü Adını Göster"
           }
         },
         "uk" : {
@@ -423518,20 +423518,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "Hiển thị tên menu trên lệnh"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "在命令旁显示菜单名称"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Menu Name on Commands"
+            "state" : "translated",
+            "value" : "在指令旁顯示選單名稱"
           }
         }
       }
@@ -428203,8 +428203,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "إظهار الاختصارات بجانب الأوامر"
           }
         },
         "ca" : {
@@ -428227,8 +428227,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Kurzbefehle bei Befehlen anzeigen"
           }
         },
         "el" : {
@@ -428239,8 +428239,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Mostrar atajos en los comandos"
           }
         },
         "fi" : {
@@ -428251,8 +428251,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Afficher les raccourcis sur les commandes"
           }
         },
         "he" : {
@@ -428263,8 +428263,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Billentyűparancsok megjelenítése a parancsoknál"
           }
         },
         "it" : {
@@ -428275,8 +428275,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "コマンドにショートカットを表示"
           }
         },
         "ko" : {
@@ -428287,8 +428287,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Sneltoetsen bij opdrachten tonen"
           }
         },
         "no" : {
@@ -428299,14 +428299,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Pokazuj skróty przy poleceniach"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Mostrar Atalhos nos Comandos"
           }
         },
         "pt-BR" : {
@@ -428323,8 +428323,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Показывать сочетания клавиш у команд"
           }
         },
         "sr" : {
@@ -428335,14 +428335,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Visa kortkommandon vid kommandon"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Komutlarda Kısayolları Göster"
           }
         },
         "uk" : {
@@ -428353,20 +428353,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "Hiển thị phím tắt trên lệnh"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "在命令旁显示快捷键"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show Shortcuts on Commands"
+            "state" : "translated",
+            "value" : "在指令旁顯示快速鍵"
           }
         }
       }
@@ -500908,8 +500908,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "ضمن «الأوامر الأخيرة» و«الأوامر المثبتة» في قائمة النقر بزر الماوس الأيمن للتطبيق، عرض القائمة التي يأتي منها كل أمر، مثل «ملف» أو «تحرير»"
           }
         },
         "ca" : {
@@ -500932,8 +500932,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "Unter „Zuletzt verwendete Befehle“ und „Angeheftete Befehle“ im Kontextmenü einer App anzeigen, aus welchem Menü jeder Befehl stammt, etwa „Ablage“ oder „Bearbeiten“"
           }
         },
         "el" : {
@@ -500944,8 +500944,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "En Comandos recientes y Comandos fijados del menú contextual de una app, muestra el menú del que procede cada comando, como Archivo o Edición"
           }
         },
         "fi" : {
@@ -500956,8 +500956,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "Sous Commandes récentes et Commandes épinglées dans le menu contextuel d’une app, affiche le menu d’où vient chaque commande, comme Fichier ou Édition"
           }
         },
         "he" : {
@@ -500968,8 +500968,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "Az app jobb kattintásos menüjében a Legutóbbi parancsok és a Kitűzött parancsok alatt annak a menünek a megjelenítése, amelyből az egyes parancsok származnak, például Fájl vagy Szerkesztés"
           }
         },
         "it" : {
@@ -500980,8 +500980,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "アプリの右クリックメニューの「最近のコマンド」と「ピン留めされたコマンド」で、各コマンドの元のメニュー（「ファイル」や「編集」など）を表示"
           }
         },
         "ko" : {
@@ -500992,8 +500992,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "Toon onder Recente opdrachten en Vastgezette opdrachten in het contextmenu van een app uit welk menu elke opdracht komt, zoals Archief of Wijzig"
           }
         },
         "no" : {
@@ -501004,14 +501004,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "W sekcjach Ostatnie polecenia i Przypięte polecenia w menu podręcznym aplikacji pokazuj menu, z którego pochodzi każde polecenie, na przykład Plik lub Edycja"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "Em Comandos recentes e Comandos afixados no menu de clique direito de uma app, mostrar o menu de onde vem cada comando, como Ficheiro ou Edição"
           }
         },
         "pt-BR" : {
@@ -501028,8 +501028,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "В разделах «Недавние команды» и «Закреплённые команды» контекстного меню приложения показывать меню, из которого взята каждая команда, например «Файл» или «Правка»"
           }
         },
         "sr" : {
@@ -501040,14 +501040,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "Visa vilken meny varje kommando kommer från, till exempel Arkiv eller Redigera, under Senaste kommandon och Fästa kommandon i en apps högerklicksmeny"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "Bir uygulamanın sağ tık menüsündeki Son Komutlar ve Sabitlenmiş Komutlar altında her komutun geldiği menüyü, örneğin Dosya veya Düzen, göster"
           }
         },
         "uk" : {
@@ -501058,20 +501058,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "Trong mục Lệnh gần đây và Lệnh đã ghim của menu chuột phải của ứng dụng, hiển thị menu chứa từng lệnh, như Tệp hoặc Sửa"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "在应用右键菜单的“最近命令”和“已固定命令”下，显示每条命令所属的菜单，如“文件”或“编辑”"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Under Recent Commands and Pinned Commands in an app's right-click menu, show the menu each command comes from, like File or Edit"
+            "state" : "translated",
+            "value" : "在應用程式右鍵選單的「最近使用的指令」與「已釘選的指令」下，顯示每個指令來自哪個選單，例如「檔案」或「編輯」"
           }
         }
       }
