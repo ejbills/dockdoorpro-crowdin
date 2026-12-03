@@ -89235,8 +89235,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "اختر التطبيق الذي تفتحه هذه الأداة"
           }
         },
         "ca" : {
@@ -89259,8 +89259,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Wählen Sie die App, die über dieses Widget geöffnet werden soll"
           }
         },
         "el" : {
@@ -89271,8 +89271,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Elige la app que debe abrirse desde este widget"
           }
         },
         "fi" : {
@@ -89283,8 +89283,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Choisissez l'app à ouvrir depuis ce widget"
           }
         },
         "he" : {
@@ -89295,8 +89295,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Válassza ki az appot, amelyet ez a widget megnyit"
           }
         },
         "it" : {
@@ -89307,8 +89307,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "このウィジェットから開くアプリを選択"
           }
         },
         "ko" : {
@@ -89319,8 +89319,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Kies de app die vanuit deze widget moet worden geopend"
           }
         },
         "no" : {
@@ -89331,14 +89331,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Wybierz aplikację, która ma się otwierać z tego widżetu"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Escolha a aplicação que deve abrir a partir deste widget"
           }
         },
         "pt-BR" : {
@@ -89355,8 +89355,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Выберите приложение, которое должно открываться из этого виджета"
           }
         },
         "sr" : {
@@ -89367,14 +89367,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Välj appen som ska öppnas från den här widgeten"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Bu widget'tan açılacak uygulamayı seç"
           }
         },
         "uk" : {
@@ -89385,20 +89385,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "Chọn ứng dụng sẽ mở từ tiện ích này"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "选择此小组件要打开的应用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Choose the app that should open from this widget"
+            "state" : "translated",
+            "value" : "選擇此小工具要打開的應用程式"
           }
         }
       }
@@ -106066,8 +106066,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "تطبيق الساعة"
           }
         },
         "ca" : {
@@ -106090,8 +106090,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "Uhr-App"
           }
         },
         "el" : {
@@ -106102,8 +106102,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "App de reloj"
           }
         },
         "fi" : {
@@ -106114,8 +106114,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "Application d'horloge"
           }
         },
         "he" : {
@@ -106126,8 +106126,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "Óra app"
           }
         },
         "it" : {
@@ -106138,8 +106138,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "時計アプリ"
           }
         },
         "ko" : {
@@ -106150,8 +106150,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "Klok-app"
           }
         },
         "no" : {
@@ -106162,14 +106162,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "Aplikacja zegara"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "Aplicação de Relógio"
           }
         },
         "pt-BR" : {
@@ -106186,8 +106186,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "Приложение Часов"
           }
         },
         "sr" : {
@@ -106198,14 +106198,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "Klockapp"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "Saat Uygulaması"
           }
         },
         "uk" : {
@@ -106216,20 +106216,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "Ứng dụng Đồng hồ"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "时钟应用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Clock App"
+            "state" : "translated",
+            "value" : "時鐘應用程式"
           }
         }
       }
@@ -276162,8 +276162,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "إعادة القياس"
           }
         },
         "ca" : {
@@ -276186,8 +276186,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Erneut messen"
           }
         },
         "el" : {
@@ -276198,8 +276198,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Volver a medir"
           }
         },
         "fi" : {
@@ -276210,8 +276210,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Mesurer à nouveau"
           }
         },
         "he" : {
@@ -276222,8 +276222,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Újramérés"
           }
         },
         "it" : {
@@ -276234,8 +276234,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "再計測"
           }
         },
         "ko" : {
@@ -276246,8 +276246,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Meet opnieuw"
           }
         },
         "no" : {
@@ -276258,14 +276258,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Zmierz ponownie"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Medir novamente"
           }
         },
         "pt-BR" : {
@@ -276282,8 +276282,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Измерить снова"
           }
         },
         "sr" : {
@@ -276294,14 +276294,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Mät igen"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Yeniden Ölç"
           }
         },
         "uk" : {
@@ -276312,20 +276312,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "Đo lại"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "重新测量"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Measure Again"
+            "state" : "translated",
+            "value" : "重新測量"
           }
         }
       }
@@ -277773,8 +277773,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "الذاكرة التي تستخدمها الصور المصغرة للنوافذ المخزنة مؤقتًا وفق الإعدادات الحالية"
           }
         },
         "ca" : {
@@ -277797,8 +277797,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "Speicher, den zwischengespeicherte Fenster-Miniaturen mit den aktuellen Einstellungen belegen"
           }
         },
         "el" : {
@@ -277809,8 +277809,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "Memoria que usan las miniaturas de ventanas en caché con los ajustes actuales"
           }
         },
         "fi" : {
@@ -277821,8 +277821,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "Mémoire utilisée par les miniatures de fenêtre en cache avec les réglages actuels"
           }
         },
         "he" : {
@@ -277833,8 +277833,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "A gyorsítótárazott ablak-miniatűrök által használt memória a jelenlegi beállításokkal"
           }
         },
         "it" : {
@@ -277845,8 +277845,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "現在の設定でキャッシュされたウインドウのサムネールが使用するメモリ"
           }
         },
         "ko" : {
@@ -277857,8 +277857,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "Geheugen dat miniaturen van vensters in de cache gebruiken bij de huidige instellingen"
           }
         },
         "no" : {
@@ -277869,14 +277869,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "Pamięć używana przez miniatury okien w pamięci podręcznej przy bieżących ustawieniach"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "Memória utilizada pelas miniaturas de janelas em cache com as definições atuais"
           }
         },
         "pt-BR" : {
@@ -277893,8 +277893,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "Память, занятая кешированными миниатюрами окон при текущих настройках"
           }
         },
         "sr" : {
@@ -277905,14 +277905,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "Minne som används av cachade fönsterminiatyrer med nuvarande inställningar"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "Önbelleğe alınmış pencere küçük resimlerinin geçerli ayarlarda kullandığı bellek"
           }
         },
         "uk" : {
@@ -277923,20 +277923,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "Bộ nhớ mà các hình thu nhỏ cửa sổ được lưu đệm sử dụng với cài đặt hiện tại"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "当前设置下缓存的窗口缩略图占用的内存"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings"
+            "state" : "translated",
+            "value" : "目前設定下快取的視窗縮圖所佔用的記憶體"
           }
         }
       }
@@ -277952,8 +277952,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "الذاكرة التي تستخدمها الصور المصغرة للنوافذ المخزنة مؤقتًا وفق الإعدادات الحالية."
           }
         },
         "ca" : {
@@ -277976,8 +277976,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "Speicher, den zwischengespeicherte Fenster-Miniaturen mit den aktuellen Einstellungen belegen."
           }
         },
         "el" : {
@@ -277988,8 +277988,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "Memoria que usan las miniaturas de ventanas en caché con los ajustes actuales."
           }
         },
         "fi" : {
@@ -278000,8 +278000,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "Mémoire utilisée par les miniatures de fenêtre en cache avec les réglages actuels."
           }
         },
         "he" : {
@@ -278012,8 +278012,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "A gyorsítótárazott ablak-miniatűrök által használt memória a jelenlegi beállításokkal."
           }
         },
         "it" : {
@@ -278024,8 +278024,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "現在の設定でキャッシュされたウインドウのサムネールが使用するメモリ。"
           }
         },
         "ko" : {
@@ -278036,8 +278036,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "Geheugen dat miniaturen van vensters in de cache gebruiken bij de huidige instellingen."
           }
         },
         "no" : {
@@ -278048,14 +278048,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "Pamięć używana przez miniatury okien w pamięci podręcznej przy bieżących ustawieniach."
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "Memória utilizada pelas miniaturas de janelas em cache com as definições atuais."
           }
         },
         "pt-BR" : {
@@ -278072,8 +278072,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "Память, занятая кешированными миниатюрами окон при текущих настройках."
           }
         },
         "sr" : {
@@ -278084,14 +278084,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "Minne som används av cachade fönsterminiatyrer med nuvarande inställningar."
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "Önbelleğe alınmış pencere küçük resimlerinin geçerli ayarlarda kullandığı bellek."
           }
         },
         "uk" : {
@@ -278102,20 +278102,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "Bộ nhớ mà các hình thu nhỏ cửa sổ được lưu đệm sử dụng với cài đặt hiện tại."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "当前设置下缓存的窗口缩略图占用的内存。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Memory used by cached window thumbnails at the current settings."
+            "state" : "translated",
+            "value" : "目前設定下快取的視窗縮圖所佔用的記憶體。"
           }
         }
       }
@@ -392927,8 +392927,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "يلزم إذن تسجيل الشاشة لإجراء القياس."
           }
         },
         "ca" : {
@@ -392951,8 +392951,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "Zum Messen ist die Berechtigung zur Bildschirmaufnahme erforderlich."
           }
         },
         "el" : {
@@ -392963,8 +392963,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "Se necesita el permiso de Grabación de pantalla para medir."
           }
         },
         "fi" : {
@@ -392975,8 +392975,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "L'autorisation Enregistrement de l'écran est nécessaire pour effectuer la mesure."
           }
         },
         "he" : {
@@ -392987,8 +392987,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "A méréshez képernyőfelvételi engedély szükséges."
           }
         },
         "it" : {
@@ -392999,8 +392999,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "計測するには画面収録の許可が必要です。"
           }
         },
         "ko" : {
@@ -393011,8 +393011,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "Toestemming voor schermopname is nodig om te meten."
           }
         },
         "no" : {
@@ -393023,14 +393023,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "Do pomiaru wymagane jest uprawnienie „Nagrywanie ekranu i dźwięku systemowego”."
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "É necessária a permissão de Gravação do Ecrã para medir."
           }
         },
         "pt-BR" : {
@@ -393047,8 +393047,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "Для измерения требуется разрешение на запись экрана."
           }
         },
         "sr" : {
@@ -393059,14 +393059,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "Behörigheten Skärminspelning krävs för att mäta."
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "Ölçüm için Ekran Kaydı izni gerekiyor."
           }
         },
         "uk" : {
@@ -393077,20 +393077,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "Cần quyền Ghi màn hình để đo."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "需要屏幕录制权限才能测量。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Screen Recording permission is needed to measure."
+            "state" : "translated",
+            "value" : "需要螢幕錄製權限才能測量。"
           }
         }
       }
@@ -476917,8 +476917,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "التطبيق الذي تفتحه هذه الأداة عند النقر عليها"
           }
         },
         "ca" : {
@@ -476941,8 +476941,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "Die App, die dieses Widget beim Klicken öffnet"
           }
         },
         "el" : {
@@ -476953,8 +476953,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "La app que abre este widget al hacer clic"
           }
         },
         "fi" : {
@@ -476965,8 +476965,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "L'app que ce widget ouvre lorsque vous cliquez dessus"
           }
         },
         "he" : {
@@ -476977,8 +476977,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "Az app, amelyet ez a widget kattintásra megnyit"
           }
         },
         "it" : {
@@ -476989,8 +476989,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "このウィジェットをクリックしたときに開くアプリ"
           }
         },
         "ko" : {
@@ -477001,8 +477001,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "De app die deze widget opent wanneer je erop klikt"
           }
         },
         "no" : {
@@ -477013,14 +477013,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "Aplikacja, którą ten widżet otwiera po kliknięciu"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "A aplicação que este widget abre ao clicar"
           }
         },
         "pt-BR" : {
@@ -477037,8 +477037,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "Приложение, которое этот виджет открывает по нажатию"
           }
         },
         "sr" : {
@@ -477049,14 +477049,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "Appen som den här widgeten öppnar när du klickar på den"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "Bu widget'a tıklandığında açılan uygulama"
           }
         },
         "uk" : {
@@ -477067,20 +477067,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "Ứng dụng mà tiện ích này mở khi được bấm"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "点按此小组件时打开的应用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The app this widget opens when clicked"
+            "state" : "translated",
+            "value" : "按一下此小工具時打開的應用程式"
           }
         }
       }
@@ -477275,8 +477275,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "تطبيق التقويم الذي تفتحه هذه الأداة"
           }
         },
         "ca" : {
@@ -477299,8 +477299,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "Die Kalender-App, die dieses Widget öffnet"
           }
         },
         "el" : {
@@ -477311,8 +477311,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "La app de calendario que abre este widget"
           }
         },
         "fi" : {
@@ -477323,8 +477323,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "L'app de calendrier que ce widget ouvre"
           }
         },
         "he" : {
@@ -477335,8 +477335,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "A naptár app, amelyet ez a widget megnyit"
           }
         },
         "it" : {
@@ -477347,8 +477347,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "このウィジェットが開くカレンダーアプリ"
           }
         },
         "ko" : {
@@ -477359,8 +477359,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "De agenda-app die deze widget opent"
           }
         },
         "no" : {
@@ -477371,14 +477371,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "Aplikacja kalendarza, którą otwiera ten widżet"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "A aplicação de calendário que este widget abre"
           }
         },
         "pt-BR" : {
@@ -477395,8 +477395,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "Приложение календаря, которое открывает этот виджет"
           }
         },
         "sr" : {
@@ -477407,14 +477407,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "Kalenderappen som den här widgeten öppnar"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "Bu widget'ın açtığı takvim uygulaması"
           }
         },
         "uk" : {
@@ -477425,20 +477425,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "Ứng dụng lịch mà tiện ích này mở"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "此小组件打开的日历应用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "The calendar app this widget opens"
+            "state" : "translated",
+            "value" : "此小工具打開的行事曆應用程式"
           }
         }
       }
@@ -488384,8 +488384,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "ذاكرة الصور المصغرة"
           }
         },
         "ca" : {
@@ -488408,8 +488408,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Speicher für Miniaturen"
           }
         },
         "el" : {
@@ -488420,8 +488420,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Memoria de miniaturas"
           }
         },
         "fi" : {
@@ -488432,8 +488432,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Mémoire des miniatures"
           }
         },
         "he" : {
@@ -488444,8 +488444,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Miniatűrök memóriája"
           }
         },
         "it" : {
@@ -488456,8 +488456,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "サムネールのメモリ"
           }
         },
         "ko" : {
@@ -488468,8 +488468,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Miniatuurgeheugen"
           }
         },
         "no" : {
@@ -488480,14 +488480,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Pamięć miniatur"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Memória das miniaturas"
           }
         },
         "pt-BR" : {
@@ -488504,8 +488504,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Память миниатюр"
           }
         },
         "sr" : {
@@ -488516,14 +488516,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Miniatyrminne"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Küçük Resim Belleği"
           }
         },
         "uk" : {
@@ -488534,20 +488534,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "Bộ nhớ hình thu nhỏ"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "缩略图内存"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Thumbnail Memory"
+            "state" : "translated",
+            "value" : "縮圖記憶體"
           }
         }
       }
