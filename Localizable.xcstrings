@@ -34985,8 +34985,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "اسمح بالوصول لاختيار التقويمات التي تعرضها هذه الأداة"
           }
         },
         "ca" : {
@@ -35009,8 +35009,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Zugriff erlauben, um auszuwählen, welche Kalender dieses Widget anzeigt"
           }
         },
         "el" : {
@@ -35021,8 +35021,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Permite el acceso para elegir qué calendarios muestra este widget"
           }
         },
         "fi" : {
@@ -35033,8 +35033,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Autoriser l'accès pour choisir les calendriers affichés par ce widget"
           }
         },
         "he" : {
@@ -35045,8 +35045,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Engedélyezze a hozzáférést annak kiválasztásához, hogy mely naptárakat jelenítse meg ez a widget"
           }
         },
         "it" : {
@@ -35057,8 +35057,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "このウィジェットに表示するカレンダーを選択するにはアクセスを許可してください"
           }
         },
         "ko" : {
@@ -35069,8 +35069,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Geef toegang om te kiezen welke agenda’s deze widget toont"
           }
         },
         "no" : {
@@ -35081,14 +35081,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Zezwól na dostęp, aby wybrać kalendarze wyświetlane przez ten widżet"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Permita o acesso para escolher os calendários que este widget mostra"
           }
         },
         "pt-BR" : {
@@ -35105,8 +35105,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Разрешите доступ, чтобы выбрать календари, которые показывает этот виджет"
           }
         },
         "sr" : {
@@ -35117,14 +35117,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Tillåt åtkomst för att välja vilka kalendrar den här widgeten visar"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Bu widget'ın hangi takvimleri göstereceğini seçmek için erişime izin verin"
           }
         },
         "uk" : {
@@ -35135,20 +35135,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "Cho phép truy cập để chọn những lịch mà tiện ích này hiển thị"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "允许访问以选取此小组件显示的日历"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Allow access to choose which calendars this widget shows"
+            "state" : "translated",
+            "value" : "允許取用以選擇此小工具顯示的行事曆"
           }
         }
       }
@@ -52710,8 +52710,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "التطبيقات التي لا تعيد فيها حافة الشاشة إظهار Dock في وضع ملء الشاشة"
           }
         },
         "ca" : {
@@ -52734,8 +52734,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Apps, in denen der Bildschirmrand das Dock im Vollbildmodus nicht wieder einblendet"
           }
         },
         "el" : {
@@ -52746,8 +52746,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Apps en las que el borde de la pantalla no vuelve a mostrar el Dock en pantalla completa"
           }
         },
         "fi" : {
@@ -52758,8 +52758,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Apps dans lesquelles le bord de l'écran ne fait pas réapparaître le dock en plein écran"
           }
         },
         "he" : {
@@ -52770,8 +52770,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Alkalmazások, amelyekben a képernyő széle nem hozza vissza a Dockot teljes képernyőn"
           }
         },
         "it" : {
@@ -52782,8 +52782,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "フルスクリーン時に画面の端でDockが再表示されないアプリ"
           }
         },
         "ko" : {
@@ -52794,8 +52794,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Apps waarin de schermrand het Dock niet terugbrengt bij schermvullende weergave"
           }
         },
         "no" : {
@@ -52806,14 +52806,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Aplikacje, w których krawędź ekranu nie przywraca Docka w trybie pełnoekranowym"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Aplicações em que a margem do ecrã não faz a Dock reaparecer em ecrã completo"
           }
         },
         "pt-BR" : {
@@ -52830,8 +52830,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Приложения, в которых край экрана не возвращает Dock в полноэкранном режиме"
           }
         },
         "sr" : {
@@ -52842,14 +52842,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Appar där skärmkanten inte visar dockan igen i helskärmsläge"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Tam ekranda ekran kenarının dock'u geri getirmediği uygulamalar"
           }
         },
         "uk" : {
@@ -52860,20 +52860,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "Các ứng dụng mà cạnh màn hình không hiện lại dock khi ở chế độ toàn màn hình"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "全屏时屏幕边缘不会重新显示 Dock 的应用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Apps where the screen edge does not bring the dock back in fullscreen"
+            "state" : "translated",
+            "value" : "全螢幕模式下螢幕邊緣不會重新顯示 Dock 的應用程式"
           }
         }
       }
@@ -71691,8 +71691,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "إحضار النافذة إلى المقدمة أو إظهارها بالحجم الكامل بعد تمرير المؤشر فوقها في معاينة Dock"
           }
         },
         "ca" : {
@@ -71715,8 +71715,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Ein Fenster nach vorne bringen oder in voller Größe anzeigen, nachdem der Zeiger in einer Dock-Vorschau darauf verweilt"
           }
         },
         "el" : {
@@ -71727,8 +71727,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Trae una ventana al frente o la muestra a tamaño completo tras pasar el cursor sobre ella en una previsualización del Dock"
           }
         },
         "fi" : {
@@ -71739,8 +71739,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Placer une fenêtre au premier plan ou l'afficher en taille réelle après l'avoir survolée dans un aperçu du dock"
           }
         },
         "he" : {
@@ -71751,8 +71751,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Ablak előtérbe hozása vagy teljes méretben való megjelenítése, miután rámutatott egy Dock-előnézetben"
           }
         },
         "it" : {
@@ -71763,8 +71763,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Dockプレビューでウインドウにホバーしたあと、そのウインドウを前面に表示するかフルサイズで表示"
           }
         },
         "ko" : {
@@ -71775,8 +71775,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Breng een venster naar voren of toon het op volledige grootte nadat je het in een Dock-voorvertoning hebt aangewezen"
           }
         },
         "no" : {
@@ -71787,14 +71787,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Przenieś okno na wierzch lub pokaż je w pełnym rozmiarze po wskazaniu go w podglądzie Docka"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Trazer uma janela para a frente ou mostrá-la em tamanho real depois de passar o cursor sobre ela numa pré-visualização da Dock"
           }
         },
         "pt-BR" : {
@@ -71811,8 +71811,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Вывести окно на передний план или показать его в полном размере после наведения на него в предпросмотре Dock"
           }
         },
         "sr" : {
@@ -71823,14 +71823,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Lägg ett fönster överst eller visa det i full storlek efter att pekaren hållits över det i en dockförhandsvisning"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Bir dock önizlemesinde üzerine gelindikten sonra pencereyi öne getir veya tam boyutta göster"
           }
         },
         "uk" : {
@@ -71841,20 +71841,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "Đưa cửa sổ lên trước hoặc hiển thị ở kích thước đầy đủ sau khi di chuột qua cửa sổ đó trong bản xem trước của dock"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "悬停在 Dock 预览中的窗口上后，将其置于最前或以全尺寸显示"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring a window to the front or show it full size after hovering over it in a dock preview"
+            "state" : "translated",
+            "value" : "將指標懸停於 Dock 預覽中的視窗後，將其移至最前或以完整大小顯示"
           }
         }
       }
@@ -72944,8 +72944,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "إحضار النافذة إلى المقدمة"
           }
         },
         "ca" : {
@@ -72968,8 +72968,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Fenster nach vorne bringen"
           }
         },
         "el" : {
@@ -72980,8 +72980,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Traer ventana al frente"
           }
         },
         "fi" : {
@@ -72992,8 +72992,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Placer la fenêtre au premier plan"
           }
         },
         "he" : {
@@ -73004,8 +73004,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Ablak előtérbe hozása"
           }
         },
         "it" : {
@@ -73016,8 +73016,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "ウインドウを前面に表示"
           }
         },
         "ko" : {
@@ -73028,8 +73028,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Breng venster naar voren"
           }
         },
         "no" : {
@@ -73040,14 +73040,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Przenieś okno na wierzch"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Trazer Janela para a Frente"
           }
         },
         "pt-BR" : {
@@ -73064,8 +73064,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Вывести окно на передний план"
           }
         },
         "sr" : {
@@ -73076,14 +73076,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Lägg fönster överst"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Pencereyi Öne Getir"
           }
         },
         "uk" : {
@@ -73094,20 +73094,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "Đưa cửa sổ lên trước"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "将窗口置于最前"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bring Window to Front"
+            "state" : "translated",
+            "value" : "將視窗移至最前"
           }
         }
       }
@@ -77061,8 +77061,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "الوصول إلى التقويم"
           }
         },
         "ca" : {
@@ -77085,8 +77085,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Kalenderzugriff"
           }
         },
         "el" : {
@@ -77097,8 +77097,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Acceso al calendario"
           }
         },
         "fi" : {
@@ -77109,8 +77109,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Accès au calendrier"
           }
         },
         "he" : {
@@ -77121,8 +77121,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Naptár-hozzáférés"
           }
         },
         "it" : {
@@ -77133,8 +77133,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "カレンダーへのアクセス"
           }
         },
         "ko" : {
@@ -77145,8 +77145,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Agendatoegang"
           }
         },
         "no" : {
@@ -77157,14 +77157,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Dostęp do Kalendarza"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Acesso ao Calendário"
           }
         },
         "pt-BR" : {
@@ -77181,8 +77181,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Доступ к календарю"
           }
         },
         "sr" : {
@@ -77193,14 +77193,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Kalenderåtkomst"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Takvim Erişimi"
           }
         },
         "uk" : {
@@ -77211,20 +77211,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "Quyền truy cập Lịch"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "日历访问权限"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar Access"
+            "state" : "translated",
+            "value" : "行事曆取用權限"
           }
         }
       }
@@ -77419,8 +77419,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "الوصول إلى التقويم متوقف. اسمح بالوصول الكامل في إعدادات النظام لاختيار التقويمات."
           }
         },
         "ca" : {
@@ -77443,8 +77443,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "Kalenderzugriff ist deaktiviert. Erlauben Sie den Vollzugriff in den Systemeinstellungen, um Kalender auszuwählen."
           }
         },
         "el" : {
@@ -77455,8 +77455,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "El acceso al calendario está desactivado. Permite el acceso total en Ajustes del Sistema para elegir calendarios."
           }
         },
         "fi" : {
@@ -77467,8 +77467,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "L'accès au calendrier est désactivé. Autorisez l'accès complet dans Réglages Système pour choisir des calendriers."
           }
         },
         "he" : {
@@ -77479,8 +77479,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "A naptár-hozzáférés ki van kapcsolva. A naptárak kiválasztásához engedélyezze a teljes hozzáférést a Rendszerbeállításokban."
           }
         },
         "it" : {
@@ -77491,8 +77491,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "カレンダーへのアクセスがオフです。カレンダーを選択するには、システム設定でフルアクセスを許可してください。"
           }
         },
         "ko" : {
@@ -77503,8 +77503,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "De toegang tot de agenda is uitgeschakeld. Geef ‘Volledige toegang’ in Systeeminstellingen om agenda’s te kiezen."
           }
         },
         "no" : {
@@ -77515,14 +77515,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "Dostęp do Kalendarza jest wyłączony. Zezwól na pełny dostęp w Ustawieniach systemowych, aby wybrać kalendarze."
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "O acesso ao Calendário está desativado. Permita o acesso total nas Definições do Sistema para escolher calendários."
           }
         },
         "pt-BR" : {
@@ -77539,8 +77539,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "Доступ к календарю отключен. Разрешите полный доступ в Системных настройках, чтобы выбрать календари."
           }
         },
         "sr" : {
@@ -77551,14 +77551,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "Kalenderåtkomst är av. Tillåt full åtkomst i Systeminställningar för att välja kalendrar."
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "Takvim erişimi kapalı. Takvimleri seçmek için Sistem Ayarları'nda Tam Erişim'e izin verin."
           }
         },
         "uk" : {
@@ -77569,20 +77569,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "Quyền truy cập Lịch đang tắt. Cho phép Toàn quyền truy cập trong Cài đặt hệ thống để chọn lịch."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "日历访问权限已关闭。在“系统设置”中允许完全访问以选取日历。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Calendar access is off. Allow Full Access in System Settings to choose calendars."
+            "state" : "translated",
+            "value" : "未授予「行事曆」權限。請在「系統設定」中允許「完整取用權限」以選擇行事曆。"
           }
         }
       }
@@ -246794,8 +246794,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "الإبقاء مخفيًا في هذه التطبيقات"
           }
         },
         "ca" : {
@@ -246818,8 +246818,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "In diesen Apps ausgeblendet lassen"
           }
         },
         "el" : {
@@ -246830,8 +246830,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "Mantener oculto en estas apps"
           }
         },
         "fi" : {
@@ -246842,8 +246842,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "Garder masqué dans ces apps"
           }
         },
         "he" : {
@@ -246854,8 +246854,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "Rejtve tartás ezekben az alkalmazásokban"
           }
         },
         "it" : {
@@ -246866,8 +246866,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "これらのアプリでは非表示のままにする"
           }
         },
         "ko" : {
@@ -246878,8 +246878,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "Houd verborgen in deze apps"
           }
         },
         "no" : {
@@ -246890,14 +246890,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "Pozostaw ukryty w tych aplikacjach"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "Manter Oculta Nestas Aplicações"
           }
         },
         "pt-BR" : {
@@ -246914,8 +246914,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "Оставлять скрытым в этих приложениях"
           }
         },
         "sr" : {
@@ -246926,14 +246926,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "Håll gömd i de här apparna"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "Bu Uygulamalarda Gizli Tut"
           }
         },
         "uk" : {
@@ -246944,20 +246944,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "Giữ ẩn trong các ứng dụng này"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "在这些应用中保持隐藏"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep Hidden in These Apps"
+            "state" : "translated",
+            "value" : "在這些應用程式中保持隱藏"
           }
         }
       }
@@ -248763,8 +248763,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "إبقاء Dock مخفيًا في التطبيقات"
           }
         },
         "ca" : {
@@ -248787,8 +248787,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Dock in Apps ausgeblendet lassen"
           }
         },
         "el" : {
@@ -248799,8 +248799,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Mantener el Dock oculto en apps"
           }
         },
         "fi" : {
@@ -248811,8 +248811,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Garder le dock masqué dans des apps"
           }
         },
         "he" : {
@@ -248823,8 +248823,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "A Dock rejtve tartása alkalmazásokban"
           }
         },
         "it" : {
@@ -248835,8 +248835,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Dockを非表示のままにするアプリ"
           }
         },
         "ko" : {
@@ -248847,8 +248847,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Houd het Dock verborgen in apps"
           }
         },
         "no" : {
@@ -248859,14 +248859,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Pozostaw Dock ukryty w aplikacjach"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Manter a Dock Oculta em Aplicações"
           }
         },
         "pt-BR" : {
@@ -248883,8 +248883,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Оставлять Dock скрытым в приложениях"
           }
         },
         "sr" : {
@@ -248895,14 +248895,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Håll dockan gömd i appar"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Dock'u Uygulamalarda Gizli Tut"
           }
         },
         "uk" : {
@@ -248913,20 +248913,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "Giữ dock ẩn trong ứng dụng"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "在应用中保持 Dock 隐藏"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Keep the Dock Hidden in Apps"
+            "state" : "translated",
+            "value" : "在應用程式中保持 Dock 隱藏"
           }
         }
       }
@@ -299796,8 +299796,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "لم يتم العثور على تقويمات. أضف حسابًا ضمن حسابات الإنترنت في إعدادات النظام."
           }
         },
         "ca" : {
@@ -299820,8 +299820,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "Keine Kalender gefunden. Fügen Sie in den Systemeinstellungen unter „Internetaccounts“ einen Account hinzu."
           }
         },
         "el" : {
@@ -299832,8 +299832,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "No se han encontrado calendarios. Añade una cuenta en Cuentas de internet, en Ajustes del Sistema."
           }
         },
         "fi" : {
@@ -299844,8 +299844,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "Aucun calendrier trouvé. Ajoutez un compte dans Comptes Internet, dans Réglages Système."
           }
         },
         "he" : {
@@ -299856,8 +299856,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "Nem találhatók naptárak. Adjon hozzá egy fiókot a Rendszerbeállítások Internetes fiókok részében."
           }
         },
         "it" : {
@@ -299868,8 +299868,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "カレンダーが見つかりません。システム設定の“インターネットアカウント”でアカウントを追加してください。"
           }
         },
         "ko" : {
@@ -299880,8 +299880,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "Geen agenda’s gevonden. Voeg een account toe onder ‘Internetaccounts’ in Systeeminstellingen."
           }
         },
         "no" : {
@@ -299892,14 +299892,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "Nie znaleziono kalendarzy. Dodaj konto w sekcji Konta internetowe w Ustawieniach systemowych."
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "Não foram encontrados calendários. Adicione uma conta em Contas da internet, nas Definições do Sistema."
           }
         },
         "pt-BR" : {
@@ -299916,8 +299916,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "Календари не найдены. Добавьте учетную запись в разделе «Учетные записи интернета» в Системных настройках."
           }
         },
         "sr" : {
@@ -299928,14 +299928,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "Inga kalendrar hittades. Lägg till ett konto under Internetkonton i Systeminställningar."
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "Takvim bulunamadı. Sistem Ayarları'ndaki İnternet Hesapları bölümünden bir hesap ekleyin."
           }
         },
         "uk" : {
@@ -299946,20 +299946,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "Không tìm thấy lịch nào. Thêm tài khoản trong Tài khoản internet ở Cài đặt hệ thống."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "未找到日历。请在“系统设置”的“互联网账户”中添加账户。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No calendars found. Add an account under Internet Accounts in System Settings."
+            "state" : "translated",
+            "value" : "找不到行事曆。請在「系統設定」的「網際網路帳號」中加入帳號。"
           }
         }
       }
@@ -408506,8 +408506,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "تعيين مدة تمرير المؤشر قبل تشغيل إجراء التمرير"
           }
         },
         "ca" : {
@@ -408530,8 +408530,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Festlegen, wie lange der Zeiger verweilen muss, bevor die Aktion bei Zeigerkontakt ausgeführt wird"
           }
         },
         "el" : {
@@ -408542,8 +408542,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Define cuánto tiempo mantener el cursor antes de que se ejecute la acción al pasar el cursor"
           }
         },
         "fi" : {
@@ -408554,8 +408554,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Définir la durée de survol avant l'exécution de l'action au survol"
           }
         },
         "he" : {
@@ -408566,8 +408566,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Állítsa be, mennyi ideig kell rámutatni a rámutatási művelet végrehajtásáig"
           }
         },
         "it" : {
@@ -408578,8 +408578,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "ホバーアクションが実行されるまでのホバー時間を設定"
           }
         },
         "ko" : {
@@ -408590,8 +408590,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Stel in hoe lang je moet aanwijzen voordat de aanwijsactie wordt uitgevoerd"
           }
         },
         "no" : {
@@ -408602,14 +408602,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Ustaw czas wskazania wymagany przed wykonaniem czynności po wskazaniu"
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Defina quanto tempo o cursor deve permanecer antes de a ação ao pairar ser executada"
           }
         },
         "pt-BR" : {
@@ -408626,8 +408626,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Установить время наведения перед выполнением действия при наведении"
           }
         },
         "sr" : {
@@ -408638,14 +408638,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Ange hur länge pekaren ska hållas över innan hovringsåtgärden utförs"
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Üzerine gelme eylemi çalışmadan önce ne kadar üzerinde bekleneceğini ayarla"
           }
         },
         "uk" : {
@@ -408656,20 +408656,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "Đặt thời gian di chuột trước khi tác vụ khi di chuột thực hiện"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "设置悬停操作执行前所需的悬停时间"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Set how long to hover before the hover action runs"
+            "state" : "translated",
+            "value" : "設定懸停動作執行前的懸停時間"
           }
         }
       }
@@ -423552,8 +423552,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "إظهار الأحداث من التقويمات..."
           }
         },
         "ca" : {
@@ -423576,8 +423576,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Ereignisse aus Kalender(n) anzeigen..."
           }
         },
         "el" : {
@@ -423588,8 +423588,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Mostrar eventos de los calendarios..."
           }
         },
         "fi" : {
@@ -423600,8 +423600,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Afficher les évènements des calendriers..."
           }
         },
         "he" : {
@@ -423612,8 +423612,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Események megjelenítése a következő naptárakból..."
           }
         },
         "it" : {
@@ -423624,8 +423624,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "イベントを表示するカレンダー..."
           }
         },
         "ko" : {
@@ -423636,8 +423636,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Toon activiteiten uit agenda(’s)..."
           }
         },
         "no" : {
@@ -423648,14 +423648,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Pokazuj wydarzenia z kalendarzy..."
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Mostrar eventos dos calendários..."
           }
         },
         "pt-BR" : {
@@ -423672,8 +423672,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Показывать события из календарей..."
           }
         },
         "sr" : {
@@ -423684,14 +423684,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Visa händelser från kalendrar..."
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Şu takvimlerdeki etkinlikleri göster..."
           }
         },
         "uk" : {
@@ -423702,20 +423702,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "Hiển thị sự kiện từ lịch..."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "显示以下日历中的日程..."
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Show events from calendar(s)..."
+            "state" : "translated",
+            "value" : "顯示下列行事曆的行程..."
           }
         }
       }
@@ -532440,8 +532440,8 @@
         },
         "ar" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "عندما يكون أحد هذه التطبيقات نشطًا في وضع ملء الشاشة، لا يؤدي تحريك المؤشر إلى حافة الشاشة إلى إعادة إظهار Dock. مفيد للألعاب."
           }
         },
         "ca" : {
@@ -532464,8 +532464,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "Solange eine dieser Apps im Vollbildmodus aktiv ist, blendet das Bewegen des Zeigers an den Bildschirmrand das Dock nicht wieder ein. Praktisch für Spiele."
           }
         },
         "el" : {
@@ -532476,8 +532476,8 @@
         },
         "es" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "Mientras una de estas apps está activa en pantalla completa, mover el cursor al borde de la pantalla no vuelve a mostrar el Dock. Útil para juegos."
           }
         },
         "fi" : {
@@ -532488,8 +532488,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "Lorsqu'une de ces apps est active en plein écran, déplacer le curseur vers le bord de l'écran ne fait pas réapparaître le dock. Utile pour les jeux."
           }
         },
         "he" : {
@@ -532500,8 +532500,8 @@
         },
         "hu" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "Amíg ezen alkalmazások egyike teljes képernyőn aktív, a kurzor képernyő szélére mozgatása nem hozza vissza a Dockot. Játékokhoz hasznos."
           }
         },
         "it" : {
@@ -532512,8 +532512,8 @@
         },
         "ja" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "これらのアプリのいずれかがフルスクリーンでアクティブな間は、カーソルを画面の端に移動してもDockは再表示されません。ゲームに便利です。"
           }
         },
         "ko" : {
@@ -532524,8 +532524,8 @@
         },
         "nl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "Zolang een van deze apps schermvullend actief is, brengt het bewegen van de aanwijzer naar de schermrand het Dock niet terug. Handig voor games."
           }
         },
         "no" : {
@@ -532536,14 +532536,14 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "Gdy jedna z tych aplikacji jest aktywna w trybie pełnoekranowym, przesunięcie kursora do krawędzi ekranu nie przywraca Docka. Przydatne w grach."
           }
         },
         "pt" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "Enquanto uma destas aplicações estiver ativa em ecrã completo, mover o cursor para a margem do ecrã não faz a Dock reaparecer. Útil para jogos."
           }
         },
         "pt-BR" : {
@@ -532560,8 +532560,8 @@
         },
         "ru" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "Пока одно из этих приложений активно в полноэкранном режиме, перемещение курсора к краю экрана не возвращает Dock. Полезно для игр."
           }
         },
         "sr" : {
@@ -532572,14 +532572,14 @@
         },
         "sv" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "När en av de här apparna är aktiv i helskärmsläge visas dockan inte igen när pekaren flyttas till skärmkanten. Användbart för spel."
           }
         },
         "tr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "Bu uygulamalardan biri tam ekranda etkinken imleci ekran kenarına götürmek dock'u geri getirmez. Oyunlar için kullanışlıdır."
           }
         },
         "uk" : {
@@ -532590,20 +532590,20 @@
         },
         "vi" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "Khi một trong các ứng dụng này đang hoạt động ở chế độ toàn màn hình, việc di chuyển con trỏ đến cạnh màn hình sẽ không hiện lại dock. Hữu ích cho trò chơi."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "当其中一个应用在全屏模式下处于活跃状态时，将光标移到屏幕边缘不会重新显示 Dock。适用于游戏。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "While one of these apps is active in fullscreen, moving the cursor to the screen edge does not bring the dock back. Useful for games."
+            "state" : "translated",
+            "value" : "當其中一個應用程式在全螢幕模式下處於使用中時，將指標移至螢幕邊緣不會重新顯示 Dock。適合遊戲使用。"
           }
         }
       }
