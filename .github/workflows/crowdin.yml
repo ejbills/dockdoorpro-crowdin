@@ -74,7 +74,7 @@ jobs:
           config: 'crowdin.yml'
           upload_sources: true
           upload_translations: true
-          download_translations: true
+          download_translations: false
           push_translations: false
           push_sources: false
           localization_branch_name: crowdin-localization-dockdoorpro
@@ -85,6 +85,37 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
           CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+
+      # Not download_translations: project builds keep serving a stale export until a source string changes.
+      - name: Download current translations from Crowdin
+        env:
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+        run: |
+          set -euo pipefail
+          api="https://api.crowdin.com/api/v2/projects/${CROWDIN_PROJECT_ID}"
+          auth="Authorization: Bearer ${CROWDIN_PERSONAL_TOKEN}"
+
+          file_id="$(curl -sSf -H "$auth" "${api}/files?limit=500" \
+            | jq -r '[.data[].data | select(.name == "Localizable.xcstrings")][0].id // empty')"
+          language="$(curl -sSf -H "$auth" "$api" | jq -r '.data.targetLanguageIds[0] // empty')"
+          if [[ -z "$file_id" || -z "$language" ]]; then
+            echo "::error::Crowdin project has no Localizable.xcstrings or no target language."
+            exit 1
+          fi
+
+          url="$(curl -sSf -X POST -H "$auth" -H "Content-Type: application/json" \
+            -d "{\"targetLanguageId\":\"${language}\",\"fileIds\":[${file_id}]}" \
+            "${api}/translations/exports" | jq -r '.data.url // empty')"
+          if [[ -z "$url" ]]; then
+            echo "::error::Crowdin returned no export URL."
+            exit 1
+          fi
+
+          curl -sSf -o "$RUNNER_TEMP/Localizable.xcstrings" "$url"
+          jq -e '.strings | length > 0' "$RUNNER_TEMP/Localizable.xcstrings" > /dev/null
+          echo "Exported file ${file_id} (multilingual) via ${language}: $(jq '.strings | length' "$RUNNER_TEMP/Localizable.xcstrings") keys"
+          mv "$RUNNER_TEMP/Localizable.xcstrings" Localizable.xcstrings
 
       - name: Commit Crowdin result if changed
         run: |
